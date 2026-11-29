@@ -1,0 +1,4 @@
+road map 21x21 junctions, 200 m apart; river with 3 bridges; divided main road with 3 U-turns; 300 cars; short list = 8 nearest within 1500 m; 5000 tries, seed 7
+straight-line nearest car was NOT the fastest in 61.4% of tries
+slower by more than 1 min in 18.4% of tries, more than 2 min in 5.3%
+when it was wrong, it was slower by a median of 0.37 min (worst: {'extra_s': 620.3, 'straight_line_car_min': 10.8, 'fastest_car_min': 0.5})

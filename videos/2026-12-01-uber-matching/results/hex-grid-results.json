@@ -1,0 +1,60 @@
+{
+  "machine": {
+    "cpu": "AMD Ryzen 7 7735U with Radeon Graphics",
+    "os": "Linux-7.3.4-300.fc45.x86_64-x86_64-with-glibc2.44",
+    "python": "3.15.2",
+    "sqlite": "3.54.1",
+    "date": "2026-11-29T16:06:27"
+  },
+  "settings": {
+    "city_m": 30000,
+    "hex_edge_m": 460.0,
+    "requests": 2000,
+    "seed": 42,
+    "drivers_spread": "uniform random"
+  },
+  "results": [
+    {
+      "drivers": 10000,
+      "requests": 2000,
+      "scan_ms_per_request": 3.2858,
+      "grid_ms_per_request": 0.0265,
+      "speedup": 124.1,
+      "checks_scan": 10000,
+      "checks_grid_avg": 42.8,
+      "checks_ratio": 233.5,
+      "same_nearest_driver_pct": 100.0,
+      "answered_with_7_cells_pct": 100.0,
+      "index_build_ms": 16.0,
+      "hexagons_with_drivers": 1679
+    },
+    {
+      "drivers": 50000,
+      "requests": 2000,
+      "scan_ms_per_request": 11.9254,
+      "grid_ms_per_request": 0.1073,
+      "speedup": 111.1,
+      "checks_scan": 50000,
+      "checks_grid_avg": 213.6,
+      "checks_ratio": 234.1,
+      "same_nearest_driver_pct": 100.0,
+      "answered_with_7_cells_pct": 100.0,
+      "index_build_ms": 63.7,
+      "hexagons_with_drivers": 1723
+    },
+    {
+      "drivers": 100000,
+      "requests": 2000,
+      "scan_ms_per_request": 23.2549,
+      "grid_ms_per_request": 0.2547,
+      "speedup": 91.3,
+      "checks_scan": 100000,
+      "checks_grid_avg": 427.8,
+      "checks_ratio": 233.7,
+      "same_nearest_driver_pct": 100.0,
+      "answered_with_7_cells_pct": 100.0,
+      "index_build_ms": 99.7,
+      "hexagons_with_drivers": 1727
+    }
+  ]
+}

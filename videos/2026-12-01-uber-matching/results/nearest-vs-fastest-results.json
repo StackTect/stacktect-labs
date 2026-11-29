@@ -1,0 +1,40 @@
+{
+  "machine": {
+    "cpu": "AMD Ryzen 7 7735U with Radeon Graphics",
+    "os": "Linux-7.3.4-300.fc45.x86_64-x86_64-with-glibc2.44",
+    "python": "3.15.2",
+    "sqlite": "3.54.1",
+    "date": "2026-11-29T16:07:12"
+  },
+  "settings": {
+    "grid": 21,
+    "step_m": 200,
+    "bridges": [
+      3,
+      10,
+      17
+    ],
+    "uturn_rows": [
+      2,
+      10,
+      18
+    ],
+    "cars": 300,
+    "shortlist": 8,
+    "radius_m": 1500,
+    "tries": 5000,
+    "seed": 7
+  },
+  "results": {
+    "tries": 5000,
+    "straight_line_nearest_not_fastest_pct": 61.4,
+    "median_extra_minutes_when_wrong": 0.37,
+    "wrong_by_over_1_min_pct": 18.4,
+    "wrong_by_over_2_min_pct": 5.3,
+    "worst_case": {
+      "extra_s": 620.3,
+      "straight_line_car_min": 10.8,
+      "fastest_car_min": 0.5
+    }
+  }
+}
