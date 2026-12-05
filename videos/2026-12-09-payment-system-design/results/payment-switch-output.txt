@@ -1,0 +1,4 @@
+Design A: timeouts 2,987 | shops paid twice 1,441 (Rs 720,500) | payments stuck in transit 1,563 | pending 0 | ledger total Rs 0
+Design B: timeouts 2,987 | shops paid twice 0 (Rs 0) | payments stuck in transit 171 | pending 4 | ledger total Rs 0
+Design C: timeouts 2,987 | shops paid twice 0 (Rs 0) | payments stuck in transit 171 | pending 4 | ledger total Rs 0
+   after reconciliation: shops paid twice 0 | stuck 0 | pending 0 | fixed {'stuck_money_returned': 171, 'pending_but_shop_paid': 2} | ledger total Rs 0

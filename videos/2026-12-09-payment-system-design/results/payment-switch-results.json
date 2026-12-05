@@ -1,0 +1,101 @@
+{
+  "machine": {
+    "cpu": "AMD Ryzen 7 7735U with Radeon Graphics",
+    "os": "Linux-7.3.4-300.fc45.x86_64-x86_64-with-glibc2.44",
+    "python": "3.15.2",
+    "sqlite": "3.54.1",
+    "date": "2026-12-01T22:27:47"
+  },
+  "settings": {
+    "payments": 100000,
+    "amount_rupees": 500,
+    "seed": 7,
+    "p_credit_lost": 0.015,
+    "p_reply_lost": 0.015,
+    "p_check_or_reversal_lost": 0.1,
+    "max_status_checks": 3
+  },
+  "runs": [
+    {
+      "design": "A",
+      "events": {
+        "timeouts": 2987,
+        "paid_again": 2987
+      },
+      "before_reconciliation": {
+        "shops_paid_twice": 1441,
+        "rupees_paid_twice": 720500,
+        "money_stuck_in_transit_rupees": 781500,
+        "payments_stuck": 1563,
+        "shops_never_paid": 17,
+        "switch_status_counts": {
+          "success": 99928,
+          "failed": 3059
+        },
+        "ledger_total_rupees": 0
+      },
+      "after_reconciliation": null
+    },
+    {
+      "design": "B",
+      "events": {
+        "timeouts": 2987,
+        "checks_used": 3302,
+        "reversal_lost": 169,
+        "pending_after_checks": 4
+      },
+      "before_reconciliation": {
+        "shops_paid_twice": 0,
+        "rupees_paid_twice": 0,
+        "money_stuck_in_transit_rupees": 85500,
+        "payments_stuck": 171,
+        "shops_never_paid": 1529,
+        "switch_status_counts": {
+          "success": 98469,
+          "reversed": 1527,
+          "pending": 4
+        },
+        "ledger_total_rupees": 0
+      },
+      "after_reconciliation": null
+    },
+    {
+      "design": "C",
+      "events": {
+        "timeouts": 2987,
+        "checks_used": 3302,
+        "reversal_lost": 169,
+        "pending_after_checks": 4
+      },
+      "before_reconciliation": {
+        "shops_paid_twice": 0,
+        "rupees_paid_twice": 0,
+        "money_stuck_in_transit_rupees": 85500,
+        "payments_stuck": 171,
+        "shops_never_paid": 1529,
+        "switch_status_counts": {
+          "success": 98469,
+          "reversed": 1527,
+          "pending": 4
+        },
+        "ledger_total_rupees": 0
+      },
+      "after_reconciliation": {
+        "shops_paid_twice": 0,
+        "rupees_paid_twice": 0,
+        "money_stuck_in_transit_rupees": 0,
+        "payments_stuck": 0,
+        "shops_never_paid": 1529,
+        "switch_status_counts": {
+          "success": 98471,
+          "reversed": 1529
+        },
+        "ledger_total_rupees": 0,
+        "fixed": {
+          "stuck_money_returned": 171,
+          "pending_but_shop_paid": 2
+        }
+      }
+    }
+  ]
+}
