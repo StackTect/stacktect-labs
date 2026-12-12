@@ -1,0 +1,2 @@
+Umbrella, windproof, large 384 [0.077, 0.128, 0.082, 0.098] 0.099
+stay dry in the Mumbai monsoon 384 [-0.039, -0.029, 0.046, 0.045] 0.013
