@@ -1,6 +1,6 @@
 # Vector Databases: How They Skip 99% and Still Find It
 
-Video: (link added after upload)
+Video: https://youtu.be/gdXbjAYr0Hw
 
 In this lab you check the two claims from the video on your own laptop:
 
