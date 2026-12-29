@@ -1,0 +1,282 @@
+{
+ "A open door": {
+  "seed_1": {
+   "tickets_sold": 4314,
+   "berths_sold_twice": 10,
+   "berths_to_people": 64,
+   "berths_to_bots": 4250,
+   "people_who_saw_high_load": 29926,
+   "typical_wait_for_answer_s": 58.4,
+   "longest_wait_for_answer_s": 63.0,
+   "last_ticket_sold_s": 10.1,
+   "database_attempts": 179840,
+   "attempts_nobody_was_waiting_for": 174800
+  },
+  "range_20_seeds": {
+   "tickets_sold": [
+    4305,
+    4466
+   ],
+   "berths_sold_twice": [
+    2,
+    13
+   ],
+   "berths_to_people": [
+    48,
+    78
+   ],
+   "berths_to_bots": [
+    4246,
+    4418
+   ],
+   "people_who_saw_high_load": [
+    29911,
+    29945
+   ],
+   "typical_wait_for_answer_s": [
+    58.4,
+    58.4
+   ],
+   "longest_wait_for_answer_s": [
+    62.5,
+    63.4
+   ],
+   "last_ticket_sold_s": [
+    10.1,
+    10.1
+   ],
+   "database_attempts": [
+    179716,
+    179968
+   ],
+   "attempts_nobody_was_waiting_for": [
+    174645,
+    174960
+   ]
+  }
+ },
+ "B atomic berth": {
+  "seed_1": {
+   "tickets_sold": 4304,
+   "berths_sold_twice": 0,
+   "berths_to_people": 64,
+   "berths_to_bots": 4240,
+   "people_who_saw_high_load": 29926,
+   "typical_wait_for_answer_s": 58.4,
+   "longest_wait_for_answer_s": 63.0,
+   "last_ticket_sold_s": 10.1,
+   "database_attempts": 179840,
+   "attempts_nobody_was_waiting_for": 174800
+  },
+  "range_20_seeds": {
+   "tickets_sold": [
+    4299,
+    4453
+   ],
+   "berths_sold_twice": [
+    0,
+    0
+   ],
+   "berths_to_people": [
+    48,
+    77
+   ],
+   "berths_to_bots": [
+    4240,
+    4405
+   ],
+   "people_who_saw_high_load": [
+    29911,
+    29945
+   ],
+   "typical_wait_for_answer_s": [
+    58.4,
+    58.4
+   ],
+   "longest_wait_for_answer_s": [
+    62.5,
+    63.4
+   ],
+   "last_ticket_sold_s": [
+    10.1,
+    10.1
+   ],
+   "database_attempts": [
+    179716,
+    179968
+   ],
+   "attempts_nobody_was_waiting_for": [
+    174645,
+    174960
+   ]
+  }
+ },
+ "C + sold-out sign": {
+  "seed_1": {
+   "tickets_sold": 5049,
+   "berths_sold_twice": 0,
+   "berths_to_people": 80,
+   "berths_to_bots": 4969,
+   "people_who_saw_high_load": 29908,
+   "typical_wait_for_answer_s": 58.4,
+   "longest_wait_for_answer_s": 62.9,
+   "last_ticket_sold_s": 221.2,
+   "database_attempts": 110424,
+   "attempts_nobody_was_waiting_for": 105375
+  },
+  "range_20_seeds": {
+   "tickets_sold": [
+    5023,
+    5089
+   ],
+   "berths_sold_twice": [
+    0,
+    0
+   ],
+   "berths_to_people": [
+    63,
+    99
+   ],
+   "berths_to_bots": [
+    4936,
+    5010
+   ],
+   "people_who_saw_high_load": [
+    29891,
+    29928
+   ],
+   "typical_wait_for_answer_s": [
+    58.4,
+    58.4
+   ],
+   "longest_wait_for_answer_s": [
+    62.6,
+    63.3
+   ],
+   "last_ticket_sold_s": [
+    10.1,
+    227.2
+   ],
+   "database_attempts": [
+    102852,
+    110424
+   ],
+   "attempts_nobody_was_waiting_for": [
+    97767,
+    105375
+   ]
+  }
+ },
+ "D + waiting room": {
+  "seed_1": {
+   "tickets_sold": 10000,
+   "berths_sold_twice": 0,
+   "berths_to_people": 6038,
+   "berths_to_bots": 3962,
+   "people_who_saw_high_load": 0,
+   "typical_wait_for_answer_s": 5.4,
+   "longest_wait_for_answer_s": 20.1,
+   "last_ticket_sold_s": 20.1,
+   "database_attempts": 10000,
+   "attempts_nobody_was_waiting_for": 0
+  },
+  "range_20_seeds": {
+   "tickets_sold": [
+    10000,
+    10000
+   ],
+   "berths_sold_twice": [
+    0,
+    0
+   ],
+   "berths_to_people": [
+    5950,
+    6064
+   ],
+   "berths_to_bots": [
+    3936,
+    4050
+   ],
+   "people_who_saw_high_load": [
+    0,
+    0
+   ],
+   "typical_wait_for_answer_s": [
+    5.2,
+    6.0
+   ],
+   "longest_wait_for_answer_s": [
+    19.9,
+    20.1
+   ],
+   "last_ticket_sold_s": [
+    20.0,
+    20.1
+   ],
+   "database_attempts": [
+    10000,
+    10000
+   ],
+   "attempts_nobody_was_waiting_for": [
+    0,
+    0
+   ]
+  }
+ },
+ "E + bot filter": {
+  "seed_1": {
+   "tickets_sold": 10000,
+   "berths_sold_twice": 0,
+   "berths_to_people": 9730,
+   "berths_to_bots": 270,
+   "people_who_saw_high_load": 0,
+   "typical_wait_for_answer_s": 5.2,
+   "longest_wait_for_answer_s": 18.1,
+   "last_ticket_sold_s": 22.2,
+   "database_attempts": 10000,
+   "attempts_nobody_was_waiting_for": 0
+  },
+  "range_20_seeds": {
+   "tickets_sold": [
+    10000,
+    10000
+   ],
+   "berths_sold_twice": [
+    0,
+    0
+   ],
+   "berths_to_people": [
+    9686,
+    9735
+   ],
+   "berths_to_bots": [
+    265,
+    314
+   ],
+   "people_who_saw_high_load": [
+    0,
+    0
+   ],
+   "typical_wait_for_answer_s": [
+    4.9,
+    5.3
+   ],
+   "longest_wait_for_answer_s": [
+    17.8,
+    18.2
+   ],
+   "last_ticket_sold_s": [
+    19.9,
+    29.2
+   ],
+   "database_attempts": [
+    10000,
+    10000
+   ],
+   "attempts_nobody_was_waiting_for": [
+    0,
+    0
+   ]
+  }
+ }
+}
