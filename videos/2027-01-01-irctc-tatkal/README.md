@@ -1,6 +1,6 @@
 # Why IRCTC Tatkal Jams at 10 AM: a small simulation
 
-Video: (link added after upload)
+Video: https://youtu.be/En5q8oy4kig
 
 The same 10 AM crowd (30,000 people, 10,000 bots, 10,000 berths on 40 trains) against five designs: open door, atomic berth, sold-out sign,
 waiting room, bot filter.
